@@ -1,7 +1,7 @@
 💡 Ultrasonic Distance LED
 
 > A Arduino project that measures distance using the HC-SR04 ultrasonic sensor and visually indicates it with LEDs.  
-> It has been **simulated in Tinkercad**, **designed in Fritzing**, and **tested in a physical environment**.
+> It has been **simulated in Fritzing and Tinkercad** and **tested in a physical environment**.
 
 ---
 
